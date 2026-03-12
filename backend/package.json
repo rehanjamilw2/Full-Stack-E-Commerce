@@ -11,10 +11,13 @@
     "create-admin": "node utils/createAdmin.js",
     "check-admin": "node utils/checkAdmin.js",
     "reset-password": "node utils/resetPassword.js",
-    "fix-password": "node utils/fixAdminPassword.js",
-    "test-login": "node utils/testLogin.js"
+    "fix-password": "node utils/fixAdminPassword.js"
   },
-  "keywords": ["ecommerce", "api", "mongodb"],
+  "keywords": [
+    "ecommerce",
+    "api",
+    "mongodb"
+  ],
   "author": "",
   "license": "MIT",
   "dependencies": {
